@@ -1,11 +1,13 @@
 # Gameplay Tag (`com.air.gameplay-tag`)
 
-类 UE4 的 Gameplay Tag 系统。
+UE4-style hierarchical gameplay tags with editor tooling, containers, queries, and `GameObject` components.
 
-## 安装
+**Layer:** standalone domain package ? does not depend on `com.air.unity-game-core` or `com.air.unity-ui`.
+
+## Install
 
 ```json
 "com.air.gameplay-tag": "file:../CustomPackages/packages/com.air.gameplay-tag"
 ```
 
-详见 [QUICKSTART.md](QUICKSTART.md)。
+See [QUICKSTART.md](QUICKSTART.md).
