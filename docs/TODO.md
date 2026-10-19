@@ -36,5 +36,5 @@
 |-------|----------------|
 | Ability/effect/cooldown systems | Game / feature layer |
 | Networking / tag replication | Game / net layer |
-| `EventBus` / gameplay events | `com.air.unity-game-core` or game code |
+| Gameplay events (`EventManager`) | `com.air.game-core`, or game code for its own event ids |
 | UI panel flows | `com.air.unity-ui` |
